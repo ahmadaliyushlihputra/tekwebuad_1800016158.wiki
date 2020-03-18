@@ -25,3 +25,25 @@ Ekosistem pada perangkat ini menggunakan Sistem Operasi Microsoft Windows 10 pro
 
 Langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi komputer Anda.
 
+Langkah 1 : Download Node.JS
+Untuk Download Node.JS Saya Menggunakan Windows Installer(.msi) 64-bit
+Link download Node.JS terdapat di website resmi Node.Js : https://nodejs.org/en/download/
+
+
+Langkah 2 : Install Node.JS
+1. Setelah Download selesai jalankan file Node.JS Installer(.msi)
+
+2. Pilih Direktori untuk menyimpan Node.JS
+
+3. Sesampainya di Custom Step Pembaca alangkah baiknya memahami
+bahwa Installer Node.JS melakukan pengesetan otomatis Path NPM/Node pada environment variable Windows.
+
+4. Next, Kemudian pilih Install dan Run Administrator
+
+5. Tunggu hingga Installasi selesai dan tekan finish.
+
+6. Cek Installasi Node.JS
+Untuk cek Installasi Node.JS telah terpasang dengan sempurna di Windows, Pembaca hanya cukup membuka CMD (Command Line) Windows dan mengetikkan perintah
+node -v
+npm -v
+
